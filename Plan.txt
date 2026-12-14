@@ -1,0 +1,1 @@
+questionare: q points is the currency. you have to answer questions to get q points, and if you get 3 questions wrong you get a penalty, 
